@@ -1,0 +1,7 @@
+# The numbers in numbers.txt were produced with Python 3.14, numpy 2.5, scipy 1.18 and numba 0.67;
+# the figures with Python 3.9, numpy 2.0, scipy 1.13, matplotlib 3.9 and smplotlib 1.0.
+numpy
+scipy
+numba
+matplotlib
+smplotlib
